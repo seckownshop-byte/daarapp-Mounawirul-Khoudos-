@@ -1,0 +1,6 @@
+{
+  "name": "Daara Registre",
+  "description": "Système de gestion et d'administration complet pour le Daara Mounawirul Sudur, avec suivi pédagogique, financier, logistique et analyse IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
